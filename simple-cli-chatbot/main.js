@@ -4,7 +4,7 @@ const { PromptTemplate } = require('@langchain/core/prompts')
 dotenv.config();
 
 const geminiModel = new ChatGoogleGenerativeAI({
-    model: "gemini-1.5-flash",
+    model: "gemini-2.0-flash-lite-001",
     temperature: 0,
     maxRetries: 2,
 });
