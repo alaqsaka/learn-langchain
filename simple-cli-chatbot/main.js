@@ -9,13 +9,6 @@ const geminiModel = new ChatGoogleGenerativeAI({
     maxRetries: 2,
 });
 
-async function run() {
-    const response = await geminiModel.call([
-      { role: "user", content: "Say hello in a creative way!" }
-    ]);
-    console.log(response);
-}
-
 const prompt = new PromptTemplate({
     template: "User said: {input}\nAI response:",
     inputVariables: ["input"]
@@ -30,7 +23,5 @@ async function run() {
     response = await chain.invoke({ input: "Can you tell me a joke?" })
     console.log(response);
 }
-
-// run();
 
 module.exports = { chain };

@@ -1,0 +1,17 @@
+{
+  "name": "sharing-session",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^0.3.77",
+    "@langchain/google-genai": "^0.2.18",
+    "dotenv": "^17.2.2",
+    "langchain": "^0.3.34"
+  }
+}
